@@ -163,22 +163,39 @@ export function ProjectPanel({ project }: { project: Project }) {
             </ul>
           </div>
 
-          {project.liveUrl && (
-            <div data-reveal style={delay(0.3)} className="mt-7">
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 border-2 border-ink bg-accent px-5 py-3 font-mono text-sm text-on-accent shadow-[4px_4px_0_var(--ink)] transition-transform duration-200 hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
-              >
-                Verlo funcionando
-                <span
-                  aria-hidden
-                  className="transition-transform duration-200 group-hover:translate-x-1"
+          {(project.liveUrl || project.repoUrl) && (
+            <div
+              data-reveal
+              style={delay(0.3)}
+              className="mt-7 flex flex-wrap gap-3"
+            >
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-2 border-2 border-ink bg-accent px-5 py-3 font-mono text-sm text-on-accent shadow-[4px_4px_0_var(--ink)] transition-transform duration-200 hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                 >
-                  →
-                </span>
-              </a>
+                  Verlo funcionando
+                  <span
+                    aria-hidden
+                    className="transition-transform duration-200 group-hover:translate-x-1"
+                  >
+                    →
+                  </span>
+                </a>
+              )}
+
+              {project.repoUrl && (
+                <a
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 border-2 border-ink bg-surface px-5 py-3 font-mono text-sm shadow-[4px_4px_0_var(--ink)] transition-transform duration-200 hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                >
+                  Ver el código
+                </a>
+              )}
             </div>
           )}
         </div>

@@ -5,6 +5,7 @@
  */
 import type { StaticImageData } from "next/image";
 import bolsaTrabajoShot from "@/assets/proyectos/bolsa-trabajo-uttecam.jpg";
+import codedrilosShot from "@/assets/proyectos/codedrilos.jpg";
 
 export type Project = {
   slug: string;
@@ -67,6 +68,37 @@ export const projects: Project[] = [
     imageAlt:
       "Página principal de la Bolsa de Trabajo UTTECAM, con el campus de fondo y tarjetas de vacantes activas",
     host: "uttecam-test.ant-code.org",
+    status: "En línea",
+  },
+  {
+    slug: "codedrilos-site",
+    number: "02",
+    title: "Sitio de CodeDrilos",
+    kana: "チーム",
+    context: "Proyecto de equipo · CodeDrilos",
+    role: "Diseño y desarrollo",
+    team: "Equipo CodeDrilos",
+    year: "2026",
+    summary:
+      "La web del equipo de desarrollo del que formo parte, hecha para conseguir clientes. Presenta los servicios, el trabajo que ya está en producción y una forma directa de contactarlos.",
+    highlights: [
+      "Los servicios están escritos desde el problema del cliente, no desde la tecnología: nadie contrata un CRUD, contrata que su inventario deje de vivir en Excel.",
+      "Los efectos van en CSS y Canvas 2D, sin librerías 3D: una aurora de gradientes, grano de película y una cuadrícula de puntos que se dibuja cuadro a cuadro y reacciona al cursor.",
+      "Nada se oculta esperando a JavaScript y se respeta prefers-reduced-motion, así que el contenido siempre se ve.",
+    ],
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Canvas 2D",
+    ],
+    liveUrl: "https://codedrilossite.vercel.app/",
+    repoUrl: "https://github.com/Gonzalez-Ochoa-Jesus-Daniel/codedrilosSite",
+    image: codedrilosShot,
+    imageAlt:
+      "Portada del sitio de CodeDrilos, con fondo índigo, una terminal y el logotipo del cocodrilo",
+    host: "codedrilossite.vercel.app",
     status: "En línea",
   },
 ];
